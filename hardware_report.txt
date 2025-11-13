@@ -1,0 +1,50 @@
+==================================================
+RAPORT SISTEM RASPBERRY PI CM4
+==================================================
+
+--- 1. INFORMATII HARDWARE ---
+Timestamp: 2025-11-13 06:24:23
+Nume Gazda (Hostname): raspberrypi
+Sistem de Operare: Linux 6.1.21-v8+
+Arhitectura: aarch64
+Procesor: 
+Total Nuclee (Logice): 4
+RAM Total: 1.80 GB
+Procent RAM Utilizat: 35.2%
+
+==================================================
+
+--- 2. DETALII CAMERA (libcamera) ---
+Available cameras
+-----------------
+0 : imx219 [3280x2464] (/base/soc/i2c0mux/i2c@1/imx219@10)
+    Modes: 'SBGGR10_CSI2P' : 640x480 [30.00 fps - (0, 0)/0x0 crop]
+                             1640x1232 [30.00 fps - (0, 0)/0x0 crop]
+                             1920x1080 [30.00 fps - (0, 0)/0x0 crop]
+                             3280x2464 [30.00 fps - (0, 0)/0x0 crop]
+           'SBGGR8' : 640x480 [30.00 fps - (0, 0)/0x0 crop]
+                      1640x1232 [30.00 fps - (0, 0)/0x0 crop]
+                      1920x1080 [30.00 fps - (0, 0)/0x0 crop]
+                      3280x2464 [30.00 fps - (0, 0)/0x0 crop]
+
+1 : imx219 [3280x2464] (/base/soc/i2c0mux/i2c@0/imx219@10)
+    Modes: 'SBGGR10_CSI2P' : 640x480 [30.00 fps - (0, 0)/0x0 crop]
+                             1640x1232 [30.00 fps - (0, 0)/0x0 crop]
+                             1920x1080 [30.00 fps - (0, 0)/0x0 crop]
+                             3280x2464 [30.00 fps - (0, 0)/0x0 crop]
+           'SBGGR8' : 640x480 [30.00 fps - (0, 0)/0x0 crop]
+                      1640x1232 [30.00 fps - (0, 0)/0x0 crop]
+                      1920x1080 [30.00 fps - (0, 0)/0x0 crop]
+                      3280x2464 [30.00 fps - (0, 0)/0x0 crop]
+
+
+==================================================
+
+--- 3. POSIBILITATI SOFTWARE AI/CV ---
+Biblioteci Python recomandate pentru procesarea de imagine si AI pe Raspberry Pi:
+- **picamera2:** Baza moderna si rapida pentru acces direct la GPU si streaming video de la camerele Pi.
+- **OpenCV (cv2):** Esential pentru viziune computerizata, calibrare stereo, si procesare de imagine de baza.
+- **TensorFlow Lite:** Ideal pentru rularea eficienta a modelelor de Machine Learning (inferenta) pe dispozitive edge (precum CM4).
+- **SciPy/NumPy:** Utilizate pentru manipularea matricilor si algoritmi stiintifici (necesare adesea de OpenCV).
+
+==================================================

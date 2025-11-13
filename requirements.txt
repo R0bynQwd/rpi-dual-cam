@@ -1,0 +1,23 @@
+Pachet de bază pentru interacțiunea cu camerele Raspberry Pi
+
+picamera2
+
+Pachet esențial de viziune computerizată
+
+opencv-python
+
+Bază numerică pentru majoritatea bibliotecilor (OpenCV, TFLite)
+
+numpy
+
+Pachet pentru calcule științifice avansate
+
+scipy
+
+Util pentru colectarea informațiilor despre sistem
+
+psutil
+
+Suport pentru rularea modelelor TensorFlow Lite
+
+tflite-support
